@@ -59,7 +59,7 @@
     "@emotion/styled": "^11.14.1",
     "@mui/icons-material": "^7.3.7",
     "@storybook/addon-docs": "~10.6.5",
-    "@storybook/addon-links": "~10.6.5",
+    "@storybook/addon-links": "~11.0.7",
     "@storybook/cli": "~10.6.5",
     "@storybook/react-vite": "~10.6.5",
     "@storybook/test-runner": "^0.26.0",
